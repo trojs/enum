@@ -1,6 +1,6 @@
 /* eslint-disable max-statements */
 /* eslint-disable max-classes-per-file */
-/* eslint-disable sonarjs/public-static-readonly */
+
 import test from 'node:test'
 import assert from 'node:assert'
 import { Enum } from '../enum.js'
