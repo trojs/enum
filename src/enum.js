@@ -82,7 +82,7 @@ class Enum {
    * @param {object} options
    */
   setOptions (options) {
-    this.output = options?.output || this.output
+    this.output = /** @type {{ output?: string }} */ (options)?.output || this.output
   }
 
   /**
